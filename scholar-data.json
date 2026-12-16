@@ -1,1 +1,616 @@
-{"citations": 3170, "h_index": 28, "i10_index": 44, "publications": [], "updated": "initial"}
+{
+ "citations": 3378,
+ "h_index": 29,
+ "i10_index": 46,
+ "publications": [
+  {
+   "title": "Evaluating the storage stability of tomato paste using chemical preservatives: Assessing its quality attributes and predictive modeling with machine learning",
+   "authors": "SP Suvo, E Orin, MS Hossain, MS Kabir, ME Parvin, MS Mahomud, ...",
+   "journal": "Food Chemistry Advances, 101301, 2026",
+   "year": 2026,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:5qfkUJPXOUwC",
+   "cited_by": 0
+  },
+  {
+   "title": "Morpho-phytochemical and molecular diversity in cherry tomato (Solanum lycopersicum var. cerasiforme) germplasm",
+   "authors": "Z Mushrat, A Sarker, MS Kabir, S Jui, MTS Turin, MP Ali, ...",
+   "journal": "Scientific Reports, 2026",
+   "year": 2026,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:hCrLmN-GePgC",
+   "cited_by": 0
+  },
+  {
+   "title": "Effect of Aloe Vera Gel Enriched with Salicylic Acid on Quality and Shelf Life of Preharvest‐Bagged “Haribhanga” Mango During Room Temperature Storage",
+   "authors": "A Rahman, M Rukunuzzaman, A Ali, M Shamsuzzoha, M Ahmed, ...",
+   "journal": "Journal of Food Processing and Preservation 2026 (1), 3900178, 2026",
+   "year": 2026,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:86PQX7AUzd4C",
+   "cited_by": 0
+  },
+  {
+   "title": "Enhancing Postharvest Quality and Shelf Life of “Haribhanga” Mango Using On‐Tree Bagging and Aloe Vera Gel",
+   "authors": "A Abida, GS Tuhin, M Rukunuzzaman, A Khatun, A Rahman, N Akter, ...",
+   "journal": "Journal of Food Processing and Preservation 2026 (1), 5093310, 2026",
+   "year": 2026,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:PVjk1bu6vJQC",
+   "cited_by": 2
+  },
+  {
+   "title": "Impact of Aloe vera gel with chitosan and coconut oil coatings onpostharvest nutritional quality and antioxidant enzymes in ‘Mishribhog’mango during storage",
+   "authors": "MA Rahman, ML Begum, M Ahmed, MS Arfin, MT Islam",
+   "journal": "Journal of Horticultural Sciences 20 (1), 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:ClCfbGk0d_YC",
+   "cited_by": 2
+  },
+  {
+   "title": "Reconstitutable instant tomato sauce powder: Development and characterization during storage",
+   "authors": "M Sarkar, MS Kabir, M Jaber, MRI Shishir, H Khatun, M Ahmed",
+   "journal": "Food Chemistry: X, 102967, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:FPJr55Dyh1AC",
+   "cited_by": 4
+  },
+  {
+   "title": "Effect of pre-treatments and sugar coating on the physico-chemical characteristics, bioactive compounds and 1H NMR based metabolomic profile of mango (Mangifera indica) powder",
+   "authors": "SP Suvo, NHMR Mozumder, FM Joty, TMN Hasan, MS Kabir, ...",
+   "journal": "LWT, 118227, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:edDO8Oi4QzsC",
+   "cited_by": 0
+  },
+  {
+   "title": "Free and insoluble-bound phenolic compounds in parboiled and non-parboiled rice (Oryza sativa L): Impact of hydrothermal treatments",
+   "authors": "MS Kabir, MKA Kanan, J Ahmed, MA Hossain, MS Akter, KS Ahmed, ...",
+   "journal": "LWT, 118091, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:Ug5p-4gJ2f0C",
+   "cited_by": 7
+  },
+  {
+   "title": "Impact of chitosan­aloe vera gel with coconut oil coating on postharvest quality and antioxidant of ‘Gopalbhog’ mango at ambient storage",
+   "authors": "",
+   "journal": "Adv. Hort. Sci., 2025 (39(2):), 101­112, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:0N-VGjzr574C",
+   "cited_by": 0
+  },
+  {
+   "title": "Assessment of oxidative and shelf life stability of lycopene enriched butter during storage",
+   "authors": "MN Salehin, SI Khan, MS Kabir, K Kumar, S Montaha, M Arefuzzaman, ...",
+   "journal": "Food Chemistry Advances, 101003, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:q3CdL3IzO_QC",
+   "cited_by": 7
+  },
+  {
+   "title": "Chemical substitute to hydrose (Na2S2O4) on the quality and stability of ash gourd murabba",
+   "authors": "MS Kabir, ME Parvin, MS Mahomud, MS Akter, M Ahmed",
+   "journal": "Journal of Stored Products Research 111, 102458, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:k_IJM867U9cC",
+   "cited_by": 1
+  },
+  {
+   "title": "IoT-Enabled Biosensors in Food Packaging: A Breakthrough in Food Safety for Monitoring Risks in Real Time",
+   "authors": "KMMA Abdus Sobhan, Abul Hossain , Lin Wei",
+   "journal": "Foods 14, 1403, 2025",
+   "year": 2025,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:xtoqd-5pKcoC",
+   "cited_by": 191
+  },
+  {
+   "title": "Quality aspects of paddy grain and seed dried in HSTU mobile grain and seed dryer integrated with a dual heating system",
+   "authors": "MS Alam, MA Wazed, SMK Hasan, M Ahmed, MS Alam, MSH Sarker",
+   "journal": "Heliyon 10 (23), 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:foquWX3nUaYC",
+   "cited_by": 8
+  },
+  {
+   "title": "Comparative assessment of fresh and processed tomato (Solanum lycopersicum) pulps: Impact of processing on physicochemical, antioxidant, and enzymatic behavior",
+   "authors": "MS Kabir, U Roy, SP Suvo, A Sobhan, MM Kamal, MJ Akhter, MS Akter, ...",
+   "journal": "Applied Food Research 4 (2), 100550, 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:eq2jaN3J8jMC",
+   "cited_by": 7
+  },
+  {
+   "title": "Metabolomics of parboiled and non-parboiled rice on metabolites, antioxidant capacity, and minerals content in raw rice, cooked rice, and rice gruel",
+   "authors": "MS Kabir, MA Wazed, MM Rahman, MS Akter, M Ahmed",
+   "journal": "Journal of Food Measurement and Characterization 18 (8), 6551-6560, 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:isC4tDSrTZIC",
+   "cited_by": 6
+  },
+  {
+   "title": "On tree nutrients spray and bagging influenced the quality and postharvest physiology of mango (cv. Amrapali) at ambient storage",
+   "authors": "MA Khatun, M Ahmed, MS Uddin, MH Rahman, MT Islam",
+   "journal": "Plant Physiology Reports 29 (2), 367-384, 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:TFP_iSt0sucC",
+   "cited_by": 7
+  },
+  {
+   "title": "Impact of soaking and cooking treatments on the physicochemical and antioxidant properties of parboiled and non-parboiled rice (Oryza sativa L.)",
+   "authors": "MKA Kanan, T Nahar, N Islam, MJ Rahman, S Ahmed, MS Kabir, ...",
+   "journal": "Food Science and Technology International 30 (2), 160-168, 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:7PzlFSSx8tAC",
+   "cited_by": 9
+  },
+  {
+   "title": "Revolutionizing Sustainable Fashion: Jute–Mycelium Vegan Leather Reinforced with Polyhydroxyalkanoate Biopolymer Crosslinking from Novel Bacteria",
+   "authors": "S Akhter, MS Jahan, ML Rahman, TA Ruhane, M Ahmed, MA Khan",
+   "journal": "Advances in Polymer Technology 2024 (1), 1304800, 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:bEWYMUwI8FkC",
+   "cited_by": 29
+  },
+  {
+   "title": "Development of Functional Noodles by Encapsulating Mango Peel Powder as a Source of Bioactive Compounds",
+   "authors": "MR Kabir, SM Hasan, MR Islam, M Ahmed",
+   "journal": "Rakibul and Ahmed, Maruf, Development of Functional Noodles by Encapsulating …, 2024",
+   "year": 2024,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:j3f4tGmQtD8C",
+   "cited_by": 58
+  },
+  {
+   "title": "Pre-harvest bagging and ambient storage influenced fruit quality and post-harvest physiology of mango (cv. Gopalbhog)",
+   "authors": "ML Begum, M Ahmed, MA Rahman, MT Islam",
+   "journal": "Plant Physiology Reports 28 (4), 607-619, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:r0BpntZqJG4C",
+   "cited_by": 11
+  },
+  {
+   "title": "Comparison on drying characteristic, efficiency, unit drying cost and quality of maize dried by a novel multi-crop mobile dryer, existing industrial dryer and sun drying method",
+   "authors": "MS Alam, MSH Sarker, SMK Hasan, M Ahmed, MA Wazed",
+   "journal": "Journal of Agriculture and Food Research 14, 100804, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:_Qo2XoVZTnwC",
+   "cited_by": 28
+  },
+  {
+   "title": "Lentinula edodes (Berk.) Pegler",
+   "authors": "K Ameer, M Ahmed, MA Murtaza, SA Siddiqui",
+   "journal": "",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:Dip1O2bNi0gC",
+   "cited_by": 0
+  },
+  {
+   "title": "Changes of postharvest nutritional quality and antioxidant enzymes in ‘Haribhanga’mango by aloe vera gel with chitosan and coconut oil coating during ambient storage",
+   "authors": "L Begum, A Rahman, H Rahman, T Islam, M Ahmed, S Arfin, N Akter",
+   "journal": "Journal of Horticultural Research 31 (2), 79-96, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:iH-uZ7U-co4C",
+   "cited_by": 19
+  },
+  {
+   "title": "Influence ofmicroencapsulated Streptococcus thermophilus ST‑HSTU‑FPP andLimosilactobacillus fermentum LS‑HSTU‑FPP strains onbiochemical features ofyogurt followingin‑vitro …",
+   "authors": "MA Mahbubur Rahman Khan, Sabur Khan, Julkifal Islam, Shobuz Mahmud, Suchi ...",
+   "journal": "Journal of Food Measurement and Characteristics, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:RHpTSmoSYBkC",
+   "cited_by": 0
+  },
+  {
+   "title": "Extraction, purification and characterization of papain enzyme from papaya",
+   "authors": "M Khatun, M.N., Saeid, A., Mozumder, N.H.M.R. and ,*Ahmed",
+   "journal": "Food Research 7 (2), 241-247, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:mB3voiENLucC",
+   "cited_by": 18
+  },
+  {
+   "title": "Effect of citric acid concentration on physico-chemical properties, bio-active compounds and sensory attributes of dried jackfruit bulb slices during storage",
+   "authors": "RJ Hossain M.R., Ahmed M., Sarker M.S.H. and",
+   "journal": "Food Research 7 (2), 356 - 364, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:hFOr9nPyWt4C",
+   "cited_by": 1
+  },
+  {
+   "title": "Effects of various emulsifiers on physicochemical and sensory attributes of cake during storage",
+   "authors": "M Moni, A., Wazed, M.A., Khatun, M.N., Yasmin, S., Mondal, S.C. and ,*Ahmed",
+   "journal": "Food Research 7 (2), 365 - 372, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:-f6ydRqryjwC",
+   "cited_by": 7
+  },
+  {
+   "title": "Applying Paclobutrazol and flower bud pruning modify the fruiting time and fruit quality of ‘Amrapali’mango (Mangifera indica L.)",
+   "authors": "MH Rahman, MH Rahman, BC Halder, M Ahmed, NJ Nishi",
+   "journal": "The Horticulture Journal 92 (3), 255-260, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:hC7cP41nSMkC",
+   "cited_by": 10
+  },
+  {
+   "title": "Seed mucilage-based advanced carrier systems for food and nutraceuticals: fabrication, formulation efficiency, recent advancement, challenges, and perspectives",
+   "authors": "FCKWC Mohammad Rezaul Islam Shishir,Hao Suo,Farah Saleena Taip,Maruf Ahmed ...",
+   "journal": "Critical Reviews in Food Science and Nutrition, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:IWHjjKOFINEC",
+   "cited_by": 14
+  },
+  {
+   "title": "Bacteriocin production by Lactococcus lactis LL-HSTU-FPP strain isolated from fermented rice and evaluation of the biopreservation potentiality of bacteriocin on shrimp",
+   "authors": "MA Suchi Parvin Biki, Shobuz Mahmud, Sumaia Akhter, Md. Hassanur Rahman",
+   "journal": "Journal of Food Safety, 2023",
+   "year": 2023,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:ZeXyd9-uunAC",
+   "cited_by": 8
+  },
+  {
+   "title": "Design, fabrication and performance evaluation of a blackberry (Syzygium cumini) pulp extractor: Blackberry pulp extractor",
+   "authors": "M Ahmed, MR Rahman, S Pandit, MA Ali, MSH Sarker",
+   "journal": "Agricultural Engineering International: CIGR Journal 24 (4), 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:L8Ckcad2t8MC",
+   "cited_by": 0
+  },
+  {
+   "title": "Biosynthesis and characterization of bacterial nanocellulose and polyhydroxyalkanoate films using bacterial strains isolated from fermented coconut water",
+   "authors": "S Akhter, MA Khan, S Mahmud, SP Biki, M Shamsuzzoha, SMK Hasan, ...",
+   "journal": "Process Biochemistry 122, 214-223, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:9ZlFYXVOiuMC",
+   "cited_by": 12
+  },
+  {
+   "title": "Metabolic profiling of phenolics of the extracts from the various parts of blackberry plant (Syzygium cumini L.) and their antioxidant activities",
+   "authors": "MA Halim, KA Kanan, T Nahar, MJ Rahman, KS Ahmed, H Hossain, ...",
+   "journal": "Lwt 167, 113813, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:mVmsd5A6BfQC",
+   "cited_by": 75
+  },
+  {
+   "title": "Quantitative analysis of vitamins B2, B3, B5 and B6 by HPLC-UV in selected non-leafy vegetables",
+   "authors": "MA Wazed, M Hasan, MA Halim, M Akhtaruzzaman, M Ahmed, ...",
+   "journal": "International Journal Of Vegetable Science 28 (5), 493-499, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:ML0RJ9NH7IQC",
+   "cited_by": 6
+  },
+  {
+   "title": "Chemical Properties of Composite Flat Bread and their Impact on the Glycemic Index and Digestibility Rates as Well as a Quality Assessment of Composite Flour during Storage",
+   "authors": "JH Jordge, M Rahaman, MA Rahman, KA Kanan, MS Akter, ...",
+   "journal": "Starch‐Stärke, 2200015, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:4DMP91E08xMC",
+   "cited_by": 13
+  },
+  {
+   "title": "A bio-rational management strategy using insect growth regulators against Conopomorpha Sinensis (Bradley) and quality assessment of litchi fruit",
+   "authors": "AS Asha, MM Mostafiz, M Arifunnahar, MA Hossain, M Ahmed, MA Alim",
+   "journal": "Journal of the Kansas Entomological Society 94 (1), 45-58, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:Wp0gIr-vW9MC",
+   "cited_by": 2
+  },
+  {
+   "title": "EFFECTS OF ORGANIC AND CHEMICAL FERTILIZERS ON THE CONTENT OF MAJOR PHENOLIC COMPOUNDS OF CARROT",
+   "authors": "MDSIKANDMAI ALA’ ALI AHMAD AL-SUBEIHI , ABDUL AWAL , MD. WADUD AHMED , MARUF ...",
+   "journal": "Pollution Research 41 (1), 347-352, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:M3NEmzRMIkIC",
+   "cited_by": 4
+  },
+  {
+   "title": "Viability and stability of microencapsulated probiotic bacteria by freeze‐drying under in vitro gastrointestinal conditions",
+   "authors": "M Shobuz, khan Sabur, MR Khan, I Julkifal, S Uttam Kumar, ...",
+   "journal": "Journal of Food Processing and Preservation, e17123, 2022",
+   "year": 2022,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:QIV2ME_5wuYC",
+   "cited_by": 34
+  },
+  {
+   "title": "Physicochemical properties, bioactive compounds and total antioxidant activity of Blackberry (Syzygium cumini L.) juice retained by preservatives during storage",
+   "authors": "SAMSMTPSKAKM Ahmed",
+   "journal": "Journal of Food Measurement and Characterization, 2021",
+   "year": 2021,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:aqlVkmm33-oC",
+   "cited_by": 16
+  },
+  {
+   "title": "Application of Oxalic Acid and 1-Methylcyclopropane (1-Mcp) with Low and High-Density Polyethylene on Post-Harvest Storage of Litchi Fruit",
+   "authors": "MTIMA Md. Saddam Hossain, Karna Ramachandraiah , Rashidul Hasa, Rabiul Islam ...",
+   "journal": "Sustainability 2021, 13 (2), 3703., 2021",
+   "year": 2021,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:M3ejUd6NZC8C",
+   "cited_by": 38
+  },
+  {
+   "title": "Effectiveness of solvent extraction on phytochemicals and antioxidant activities from fresh and dried wheatgrass",
+   "authors": "TA Ove, AA Khatun, SB Saifullah, M Ahmed",
+   "journal": "Eur J Nutr Food Saf 13 (2), 1-10, 2021",
+   "year": 2021,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:PoWvk5oyLR8C",
+   "cited_by": 11
+  },
+  {
+   "title": "A Review on Effects of Pseudo Cereals Flour on Quality Properties of Biscuit, Cookies and Cake",
+   "authors": "ASM Ahmed",
+   "journal": "Intechopen, 2021",
+   "year": 2021,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:oNZyr7d5Mn4C",
+   "cited_by": 11
+  },
+  {
+   "title": "Citrus Fruits: Nutritive Value and Value-Added Products",
+   "authors": "MAA Saeid",
+   "journal": "IntechOpen, 2021",
+   "year": 2021,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:HDshCWvjkbEC",
+   "cited_by": 42
+  },
+  {
+   "title": "Polyethylene degradation by Ralstonia sp. strain SKM2 and Bacillus sp. strain SM1 isolated from land fill soil site",
+   "authors": "MAABMA Suchi Parvin Bikia, Shobuz Mahmuda, Sumaia Akhtera, Md. JiaurRahman ...",
+   "journal": "Environmental Technology & Innovation 22 (2021), 101495, 2021",
+   "year": 2021,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:4TOpqqG69KYC",
+   "cited_by": 118
+  },
+  {
+   "title": "Effects of Ultra-Sonication and Agitation on Bioactive Compounds and Structure of Amaranth Extract",
+   "authors": "GHJJBE Maruf Ahmed ,Karna Ramachandraiah",
+   "journal": "Foods 9 (1116), 1-18, 2020",
+   "year": 2020,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:_kc_bZDykSQC",
+   "cited_by": 36
+  },
+  {
+   "title": "Effects of ultrasonication, agitation and stirring extraction techniques on the physicochemical properties, health‐promoting phytochemicals and structure of cold‐brewed coffee",
+   "authors": "M Ahmed, GH Jiang, JS Park, KC Lee, YY Seok, JB Eun",
+   "journal": "Journal of the Science of Food and Agriculture 99 (1), 290-301, 2019",
+   "year": 2019,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:MXK_kJrjxJIC",
+   "cited_by": 55
+  },
+  {
+   "title": "A review of encapsulation of carotenoids using spray drying and freeze drying",
+   "authors": "PRDSHN Jong-Bang Eun, Ahmed Maruf",
+   "journal": "Critical Reviews in Food Science and Nutrition (In Press), 2019",
+   "year": 2019,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:kNdYIx-mwKoC",
+   "cited_by": 198
+  },
+  {
+   "title": "Flavonoids in fruits and vegetables after thermal and nonthermal processing: A review",
+   "authors": "M Ahmed, JB Eun",
+   "journal": "Critical reviews in food science and nutrition 58 (18), 3159-3188, 2018",
+   "year": 2018,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:5nxA0vEk-isC",
+   "cited_by": 183
+  },
+  {
+   "title": "Physicochemical characteristics, textural properties, and sensory attributes of low‐calorie cereal bar enhanced with different levels of saccharin during storage",
+   "authors": "J Su‐Ah, M Ahmed, JB Eun",
+   "journal": "Journal of Food Processing and Preservation 42 (2), e13486, 2018",
+   "year": 2018,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:8k81kl-MbHgC",
+   "cited_by": 20
+  },
+  {
+   "title": "Influence of extraction parameters and stability of betacyanins extracted from red amaranth during storage",
+   "authors": "MDASMFHGHJJBEM Ahmed",
+   "journal": "Journal of Food Science and Technology, 2018",
+   "year": 2018,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:3fE2CSJIrl8C",
+   "cited_by": 44
+  },
+  {
+   "title": "Extraction and characterization of pectin from pomelo peel and its impact on nutritional properties of carrot jam during storage.",
+   "authors": "JBEAM Manik Chandra Roy, Majbaul Alam, Abu Saeid, Bijoy Chandra Das, Biplob ...",
+   "journal": "Journal of Food Processing and Preservation (In Press)., 2017",
+   "year": 2017,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:UebtZRa9Y70C",
+   "cited_by": 94
+  },
+  {
+   "title": "Color, bioactive compounds and morphological characteristics of encapsulated Asian pear juice powder during spray drying.",
+   "authors": "JBE Chang-Gon Lee, Maruf Ahmed, Gui-Hun Jiang",
+   "journal": "Journal of Food Science and Technology, (In press), 2017",
+   "year": 2017,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:Se3iqnhoufwC",
+   "cited_by": 39
+  },
+  {
+   "title": "Effects of Extraction and Purification Methods on Degradation Kinetics and Stability of Lycopene from Watermelon under Storage Conditions",
+   "authors": "MA Abu Saeid, Jong Bang Eun, Md. Shafiul Azam Sagor, Atikur Rahman, Mst ...",
+   "journal": "Journal of Food Science 81 (11), C2630- C2638., 2016",
+   "year": 2016,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:0EnyYjriUFMC",
+   "cited_by": 28
+  },
+  {
+   "title": "Comparative studies on nutritional quality of commercial wheat flour in Bangladesh",
+   "authors": "A Saeid, S Hoque, U Kumar, M Das, N Muhammad, MM Rahman, ...",
+   "journal": "Bangladesh Journal of Scientific and Industrial Research 50 (3), 181-188, 2015",
+   "year": 2015,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:p__nRnzSRKYC",
+   "cited_by": 39
+  },
+  {
+   "title": "Easy method to prolong shelf life of green mango",
+   "authors": "AM Ali M.A , Islam M.A.Z , Hasan S.M.K , Saeid A",
+   "journal": "Int. Journal of Applied Sciences and Engineering Research 4 (6), 2015",
+   "year": 2015,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:e_rmSamDkqQC",
+   "cited_by": 0
+  },
+  {
+   "title": "Isolation and characterization of bromelain enzyme from pineapple and its utilization as anti-browning agent",
+   "authors": "S SARKAR",
+   "journal": "HAJEE MOHAMMAD DANESH SCIENCE AND TECHNOLOGY UNIVERSITY, DINAJPUR., 2015",
+   "year": 2015,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:e5wmG9Sq2KIC",
+   "cited_by": 24
+  },
+  {
+   "title": "Isolation and characterization of pectin extracted from lemon pomace during ripening",
+   "authors": "AKM Azad, MA Ali, MS Akter, MJ Rahman, M Ahmed",
+   "journal": "Journal of Food and Nutrition Sciences 2 (2), 30-35, 2014",
+   "year": 2014,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:ufrVoPGSRksC",
+   "cited_by": 198
+  },
+  {
+   "title": "Physicochemical properties of flour and extraction of starch from jackfruit seed",
+   "authors": "MA Fateatun Noor, Md. Jiaur Rahman, Md. Sultan Mahomud, Mst. Sorifa Akter ...",
+   "journal": "International Journal of Nutrition and Food Sciences 4 (3), 347-354, 2014",
+   "year": 2014,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:_FxGoFyzp5QC",
+   "cited_by": 165
+  },
+  {
+   "title": "Comparisons of physiochemical, total phenol, flavanoid content and functional properties in six cultivars of aromatic rice in Bangladesh",
+   "authors": "M Asaduzzaman, ME Haque, J Rahman, SMK Hasan, MA Ali, MS Akter, ...",
+   "journal": "African Journal of Food Science 7 (8), 198-203, 2013",
+   "year": 2013,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:HbR8gkJAVGIC",
+   "cited_by": 69
+  },
+  {
+   "title": "Development of chicken immunoglobulin Y for rapid detection of Cronobacter muytjensii in infant formula powder",
+   "authors": "Y Kim, S Shukla, M Ahmed, S Son, M Kim, S Oh",
+   "journal": "Food Science of Animal Resources 32 (6), 706-712, 2012",
+   "year": 2012,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:WF5omc3nYNoC",
+   "cited_by": 4
+  },
+  {
+   "title": "Nutritional compositions and health promoting phytochemicals of camu-camu (Myrciaria dubia) fruit: A review",
+   "authors": "MS Akter, S Oh, JB Eun, M Ahmed",
+   "journal": "Food Research International 44 (7), 1728-1732, 2011",
+   "year": 2011,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:2osOgNQ5qMEC",
+   "cited_by": 217
+  },
+  {
+   "title": "Optimisation of drying conditions for the extraction of β-carotene, phenolic and ascorbic acid content from yellow-fleshed sweet potato using response surface methodology",
+   "authors": "M Ahmed, MS Akter, JB Eun",
+   "journal": "International Journal of Food Science and Technology 46 (7), 1356-1362, 2011",
+   "year": 2011,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:W7OEmFMy1HYC",
+   "cited_by": 27
+  },
+  {
+   "title": "Optimization conditions for anthocyanin and phenolic content extraction form purple sweet potato using response surface methodology",
+   "authors": "M Ahmed, MSTS Akter, JB Eun",
+   "journal": "International Journal of Food Sciences and Nutrition 62 (1), 91-96, 2011",
+   "year": 2011,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:S16KYo8Pm5AC",
+   "cited_by": 53
+  },
+  {
+   "title": "Effect of blanching and drying temperatures on the physicochemical characteristics, dietary fiber composition and antioxidant-related parameters of dried persimmons peel powder",
+   "authors": "MS Akter, M Ahmed, JB Eun",
+   "journal": "International Journal of Food Sciences and Nutrition 61 (7), 702-712, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:zYLM7Y9cAGgC",
+   "cited_by": 60
+  },
+  {
+   "title": "Solvent effects on antioxidant properties of persimmon (Diospyros kaki L. cv. Daebong) seeds",
+   "authors": "MS Akter, M Ahmed, JB Eun",
+   "journal": "International journal of food science and technology 45 (11), 2258-2264, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:IjCSPb-OGe4C",
+   "cited_by": 59
+  },
+  {
+   "title": "Encapsulation by spray drying of bioactive components, physicochemical and morphological properties from purple sweet potato",
+   "authors": "M Ahmed, MS Akter, JC Lee, JB Eun",
+   "journal": "LWT-Food Science and Technology 43 (9), 1307-1312, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:u-x6o8ySG0sC",
+   "cited_by": 342
+  },
+  {
+   "title": "Dietary fibre components, antioxidant activities and hydration properties of ripe persimmon (Diospyros kaki L. cv. Daebong) peel powders as affected by different …",
+   "authors": "MS Akter, M Ahmed, JB Eun",
+   "journal": "International Journal of Food Science and Technology 45 (7), 1464-1471, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:YsMSGLbcyi4C",
+   "cited_by": 23
+  },
+  {
+   "title": "Peeling, drying temperatures, and sulphite-treatment affect physicochemical properties and nutritional quality of sweet potato flour",
+   "authors": "M Ahmed, MS Akter, JB Eun",
+   "journal": "Food chemistry 121 (1), 112-118, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:d1gkVwhDpl0C",
+   "cited_by": 224
+  },
+  {
+   "title": "Effect of pretreatments and drying temperatures on sweet potato flour",
+   "authors": "M Ahmed, AM Sorifa, JB Eun",
+   "journal": "International Journal of Food Science and Technology 45 (4), 726-732, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:qjMakFHDy7sC",
+   "cited_by": 118
+  },
+  {
+   "title": "Impact of α‐amylase and maltodextrin on physicochemical, functional and antioxidant capacity of spray‐dried purple sweet potato flour",
+   "authors": "M Ahmed, MS Akter, JB Eun",
+   "journal": "Journal of the Science of Food and Agriculture 90 (3), 494-502, 2010",
+   "year": 2010,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:9yKSN-GCB0IC",
+   "cited_by": 109
+  },
+  {
+   "title": "Effect of carboxymethylcellulose and starch as thickening agents on the quality of tomato ketchup",
+   "authors": "K Alam, M Ahmed, S Akter, N Islam, JB Eun",
+   "journal": "Pakistan Journal of Nutrition 8 (8), 1144-1149, 2009",
+   "year": 2009,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:Tyk-4Ss8FVUC",
+   "cited_by": 63
+  },
+  {
+   "title": "Effect of maltodextrin concentration and drying temperature on quality properties of purple sweet potato flour",
+   "authors": "M Ahmed, MS Akter, KB Chin, JB Eun",
+   "journal": "Food Science and Biotechnology 18 (6), 1487-1494, 2009",
+   "year": 2009,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:UeHWp8X0CEIC",
+   "cited_by": 38
+  },
+  {
+   "title": "[P3-36] Effect of peeling and pretreatment drying temperature on the quality of sweet potato flour",
+   "authors": "A Maruf, CO Rhee, JB Eun",
+   "journal": "한국식품영양과학회 학술대회발표집, 198-199, 2008",
+   "year": 2008,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:ULOm3_A8WrAC",
+   "cited_by": 0
+  },
+  {
+   "title": "Effect of processing treatments on quality of cerealbased soy bean fortified instant weaning food",
+   "authors": "M Ahmed, MB Uddin, S Akhtar, JB Eun",
+   "journal": "Pakistan Journal of Nutrition 7 (3), 493-496, 2008",
+   "year": 2008,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:eQOLeE2rZwMC",
+   "cited_by": 13
+  },
+  {
+   "title": "[OP-2] Effect of pre-treatments and dehydration methods for manu-facturing of sweet potato powder",
+   "authors": "A Maruf, JB Eun",
+   "journal": "한국식품영양과학회 학술대회발표집, 173-173, 2007",
+   "year": 2007,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:Zph67rFs4hoC",
+   "cited_by": 0
+  },
+  {
+   "title": "Period of acceptability of brinjal pickle stored in glass bottles at room temperature (20-27)",
+   "authors": "SMMA Aslam Ali",
+   "journal": "Agricultural Science Research Journal 3 (9), 267-272, 0",
+   "year": null,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:-FonjvnnhkoC",
+   "cited_by": 0
+  }
+ ],
+ "updated": "2026-12-16 09:55 UTC"
+}
