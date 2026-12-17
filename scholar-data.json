@@ -1,5 +1,5 @@
 {
- "citations": 3378,
+ "citations": 3380,
  "h_index": 29,
  "i10_index": 46,
  "publications": [
@@ -241,7 +241,7 @@
    "journal": "Journal of Food Safety, 2023",
    "year": 2023,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:ZeXyd9-uunAC",
-   "cited_by": 8
+   "cited_by": 9
   },
   {
    "title": "Design, fabrication and performance evaluation of a blackberry (Syzygium cumini) pulp extractor: Blackberry pulp extractor",
@@ -529,7 +529,7 @@
    "journal": "LWT-Food Science and Technology 43 (9), 1307-1312, 2010",
    "year": 2010,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:u-x6o8ySG0sC",
-   "cited_by": 342
+   "cited_by": 343
   },
   {
    "title": "Dietary fibre components, antioxidant activities and hydration properties of ripe persimmon (Diospyros kaki L. cv. Daebong) peel powders as affected by different …",
@@ -612,5 +612,5 @@
    "cited_by": 0
   }
  ],
- "updated": "2026-12-16 09:55 UTC"
+ "updated": "2026-12-17 21:56 UTC"
 }
