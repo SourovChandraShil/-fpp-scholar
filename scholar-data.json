@@ -1,8 +1,16 @@
 {
- "citations": 3397,
+ "citations": 3399,
  "h_index": 29,
  "i10_index": 46,
  "publications": [
+  {
+   "title": "Genetic diversity of pigmented and non-pigmented rice (Oryza sativa L.) germplasms based on morpho-nutritional traits and SSR markers",
+   "authors": "MA Zeena Salwa , Disha Roy , Sohana Jui , M. Hasanuzzaman , Maruf Ahmed , M ...",
+   "journal": "Food and Humanity 8 (101722), 1-12, 2027",
+   "year": 2027,
+   "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:_axFR9aDTf0C",
+   "cited_by": 0
+  },
   {
    "title": "Evaluating the storage stability of tomato paste using chemical preservatives: Assessing its quality attributes and predictive modeling with machine learning",
    "authors": "SP Suvo, E Orin, MS Hossain, MS Kabir, ME Parvin, MS Mahomud, ...",
@@ -377,7 +385,7 @@
    "journal": "Critical Reviews in Food Science and Nutrition (In Press), 2019",
    "year": 2019,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:kNdYIx-mwKoC",
-   "cited_by": 200
+   "cited_by": 201
   },
   {
    "title": "Flavonoids in fruits and vegetables after thermal and nonthermal processing: A review",
@@ -385,7 +393,7 @@
    "journal": "Critical reviews in food science and nutrition 58 (18), 3159-3188, 2018",
    "year": 2018,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:5nxA0vEk-isC",
-   "cited_by": 183
+   "cited_by": 184
   },
   {
    "title": "Physicochemical characteristics, textural properties, and sensory attributes of low‐calorie cereal bar enhanced with different levels of saccharin during storage",
@@ -409,7 +417,7 @@
    "journal": "Journal of Food Processing and Preservation (In Press)., 2017",
    "year": 2017,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:UebtZRa9Y70C",
-   "cited_by": 95
+   "cited_by": 96
   },
   {
    "title": "Color, bioactive compounds and morphological characteristics of encapsulated Asian pear juice powder during spray drying.",
@@ -521,7 +529,7 @@
    "journal": "International journal of food science and technology 45 (11), 2258-2264, 2010",
    "year": 2010,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:IjCSPb-OGe4C",
-   "cited_by": 59
+   "cited_by": 58
   },
   {
    "title": "Encapsulation by spray drying of bioactive components, physicochemical and morphological properties from purple sweet potato",
@@ -612,5 +620,5 @@
    "cited_by": 0
   }
  ],
- "updated": "2026-12-24 22:42 UTC"
+ "updated": "2026-12-26 12:12 UTC"
 }
