@@ -1,5 +1,5 @@
 {
- "citations": 3404,
+ "citations": 3407,
  "h_index": 29,
  "i10_index": 46,
  "publications": [
@@ -25,7 +25,7 @@
    "journal": "Scientific Reports, 2026",
    "year": 2026,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:hCrLmN-GePgC",
-   "cited_by": 0
+   "cited_by": 1
   },
   {
    "title": "Effect of Aloe Vera Gel Enriched with Salicylic Acid on Quality and Shelf Life of Preharvest‐Bagged “Haribhanga” Mango During Room Temperature Storage",
@@ -105,7 +105,7 @@
    "journal": "Foods 14, 1403, 2025",
    "year": 2025,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:xtoqd-5pKcoC",
-   "cited_by": 196
+   "cited_by": 198
   },
   {
    "title": "Quality aspects of paddy grain and seed dried in HSTU mobile grain and seed dryer integrated with a dual heating system",
@@ -273,7 +273,7 @@
    "journal": "Lwt 167, 113813, 2022",
    "year": 2022,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:mVmsd5A6BfQC",
-   "cited_by": 76
+   "cited_by": 77
   },
   {
    "title": "Quantitative analysis of vitamins B2, B3, B5 and B6 by HPLC-UV in selected non-leafy vegetables",
@@ -329,7 +329,7 @@
    "journal": "Sustainability 2021, 13 (2), 3703., 2021",
    "year": 2021,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:M3ejUd6NZC8C",
-   "cited_by": 38
+   "cited_by": 37
   },
   {
    "title": "Effectiveness of solvent extraction on phytochemicals and antioxidant activities from fresh and dried wheatgrass",
@@ -620,5 +620,5 @@
    "cited_by": 0
   }
  ],
- "updated": "2026-12-27 12:26 UTC"
+ "updated": "2026-12-28 15:15 UTC"
 }
