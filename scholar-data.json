@@ -1,5 +1,5 @@
 {
- "citations": 3407,
+ "citations": 3409,
  "h_index": 29,
  "i10_index": 46,
  "publications": [
@@ -329,7 +329,7 @@
    "journal": "Sustainability 2021, 13 (2), 3703., 2021",
    "year": 2021,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:M3ejUd6NZC8C",
-   "cited_by": 37
+   "cited_by": 38
   },
   {
    "title": "Effectiveness of solvent extraction on phytochemicals and antioxidant activities from fresh and dried wheatgrass",
@@ -369,7 +369,7 @@
    "journal": "Foods 9 (1116), 1-18, 2020",
    "year": 2020,
    "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=TRiGmAEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=TRiGmAEAAAAJ:_kc_bZDykSQC",
-   "cited_by": 36
+   "cited_by": 37
   },
   {
    "title": "Effects of ultrasonication, agitation and stirring extraction techniques on the physicochemical properties, health‐promoting phytochemicals and structure of cold‐brewed coffee",
@@ -620,5 +620,5 @@
    "cited_by": 0
   }
  ],
- "updated": "2026-12-28 15:15 UTC"
+ "updated": "2026-12-29 23:23 UTC"
 }
